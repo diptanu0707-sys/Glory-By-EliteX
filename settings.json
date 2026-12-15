@@ -1,0 +1,5 @@
+{
+  "homer_enabled": true,
+  "homer_interval_seconds": 65,
+  "homer_first_delay_seconds": 15
+}
